@@ -4,8 +4,8 @@ A minimal Next.js starter with Tailwind CSS and TypeScript.
 
 ## Requirements
 
-- Node.js 18+
-- pnpm (`npm install -g pnpm`)
+- Node.js 20.9+
+- pnpm 10+ (`npm install -g pnpm`)
 
 ## Getting Started
 
